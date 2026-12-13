@@ -1,0 +1,114 @@
+
+/* General styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f7fa;
+    color: #101d35;
+}
+
+/* Navbar */
+.navbar {
+    background-color: #101d35;
+}
+
+.navbar-brand {
+    color: #f4b942 !important;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.nav-link {
+    color: white !important;
+}
+
+.nav-link:hover {
+    color: #f4b942 !important;
+}
+
+/* Home banner */
+.hero {
+    min-height: 550px;
+    background: linear-gradient(
+        rgba(10, 20, 40, 0.75),
+        rgba(10, 20, 40, 0.75)
+    ),
+    url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdbNX2A3b52JN2MNnYsM4XixqpIET-t3CFqnx04fRNOA&s=10")
+    center/cover no-repeat;
+
+    display: flex;
+    align-items: center;
+    color: white;
+}
+
+.hero h1 {
+    font-size: 50px;
+    font-weight: bold;
+}
+
+.text-gold {
+    color: #f4b942;
+}
+
+.btn-gold {
+    background-color: #f4b942;
+    color: #101d35;
+    border: none;
+    font-weight: bold;
+}
+
+.btn-gold:hover {
+    background-color: #dda32e;
+    color: #101d35;
+}
+
+/* Section headings */
+.section-title {
+    font-weight: bold;
+    color: #101d35;
+}
+
+/* Car cards */
+.car-card {
+    border: none;
+    transition: 0.3s;
+    height: 100%;
+}
+
+.car-card:hover {
+    transform: translateY(-6px);
+}
+
+.car-card img {
+    height: 190px;
+    object-fit: cover;
+}
+
+.car-price {
+    color: #d99a19;
+    font-size: 21px;
+    font-weight: bold;
+}
+
+/* Sell page */
+.sell-section {
+    background-color: white;
+    border-radius: 12px;
+}
+
+/* Footer */
+footer {
+    background-color: #101d35;
+    color: white;
+    padding: 25px 0;
+}
+
+/* Responsive banner */
+@media (max-width: 768px) {
+    .hero {
+        min-height: 450px;
+    }
+
+    .hero h1 {
+        font-size: 35px;
+    }
+}
